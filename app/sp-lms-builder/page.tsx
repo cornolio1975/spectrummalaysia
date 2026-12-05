@@ -29,7 +29,7 @@ const features = [
 
 const faqs = [
   { question: "Is this the Spectrum learner portal?", answer: "SP LMS Builder is a service for organisations that want their own learning platform. Existing Spectrum learners should use Access LMS in the navigation." },
-  { question: "What does the all-in package cover?", answer: "Each quotation brings together LMS setup, domain connection or an agreed standard domain, managed hosting, SSL, AI setup, Google Meet setup and administrator onboarding. The quotation states the coverage period, renewals, licences, capacity and support scope." },
+  { question: "What does the all-in package cover?", answer: "See the all-in setup summary below the package comparison for included services and agreed allowances." },
   { question: "Are AI usage and Google Workspace licences unlimited?", answer: "No. AI usage allowances and additional usage charges are agreed in the quotation. Google Workspace licences, meeting capacity, recordings and attendance features depend on the selected Google plan and permissions; setup alone does not include every paid feature." },
   { question: "Can we start small and upgrade?", answer: "Yes. Start by discussing the Launch package. We will assess the capacity, migration and feature changes needed before agreeing a move to Growth or Enterprise." },
   { question: "Can you migrate our current courses and learners?", answer: "We assess your source files, content rights, formats and data volume during consultation. The migration scope, responsibilities and timeline are confirmed before you commit." },
@@ -48,7 +48,7 @@ export default function LmsBuilderPage() {
               <p className="mb-4 text-xs font-bold uppercase tracking-widest text-orange-700">Division 04 / SaaS LMS Solutions</p>
               <p className="mb-5 text-lg font-bold">SP LMS Builder <span className="block text-sm font-normal text-slate-600">Powered by SP Digital Systems</span></p>
               <h1 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl font-['Sora']">Your own learning platform.<span className="block text-orange-600">Built to grow.</span></h1>
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">From a simple LMS to an enterprise system, give your learners a space that carries your brand. Spectrum brings you SP LMS Builder, the LMS product division of SP Digital Systems.</p>
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">From a simple LMS to an enterprise system, give your learners a space that carries your brand. Choose a platform suited to your organisation and teaching needs.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#plans" className="inline-flex items-center gap-2 rounded-xl bg-orange-600 px-6 py-3 font-bold text-white hover:bg-orange-700">Explore the plans <ArrowRight className="h-4 w-4" /></a>
                 <a href="#enquire" className="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold hover:border-orange-500">Request a consultation</a>
@@ -67,7 +67,7 @@ export default function LmsBuilderPage() {
         </section>
 
         <section id="plans" className="scroll-mt-28 bg-slate-50 px-4 py-16 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-7xl"><p className="text-xs font-bold uppercase tracking-widest text-orange-700">Three packages / Your next stage</p><h2 className="mt-3 text-3xl font-bold font-['Sora']">Start where you are.</h2><p className="mt-4 max-w-3xl leading-relaxed text-slate-600">Choose a starting point for your consultation. Package features, availability, capacity and delivery dates are confirmed in your proposal before sign-off. Prices will be confirmed by quotation.</p>
+          <div className="mx-auto max-w-7xl"><p className="text-xs font-bold uppercase tracking-widest text-orange-700">Three packages / Your next stage</p><h2 className="mt-3 text-3xl font-bold font-['Sora']">Start where you are.</h2><p className="mt-4 max-w-3xl leading-relaxed text-slate-600">Choose a starting point for your consultation. Your proposal confirms pricing, capacity, features and delivery dates.</p>
             <div className="mt-10 grid gap-6 lg:grid-cols-3">{LMS_PLANS.map((plan, index) => <article key={plan.name} className={`flex flex-col rounded-3xl border bg-white p-6 sm:p-8 ${index === 1 ? "border-orange-400 shadow-lg shadow-orange-100" : "border-slate-200"}`}><p className="text-xs font-bold uppercase tracking-wider text-orange-700">0{index + 1}</p><h3 className="mt-4 text-2xl font-bold font-['Sora']">{plan.name}</h3><p className="mt-2 text-sm font-semibold text-slate-700">{plan.audience}</p><p className="mt-4 text-sm leading-relaxed text-slate-600">{plan.summary}</p><p className="my-6 border-y border-slate-100 py-4 font-bold">{index === 2 ? "Tailored enterprise quotation" : "Request quotation"}</p><ul className="mb-8 space-y-4">{plan.highlights.map(item => <li key={item} className="flex gap-3 text-sm leading-relaxed"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-orange-600" />{item}</li>)}</ul><a href="#enquire" className="mt-auto rounded-xl bg-slate-900 px-4 py-3 text-center text-sm font-bold text-white hover:bg-orange-700">Discuss {plan.name.replace("SP LMS ", "")}</a></article>)}</div>
           </div>
         </section>
