@@ -30,7 +30,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
     message: "",
   });
 
-  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
   const [feedbackMsg, setFeedbackMsg] = useState("");
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -42,22 +42,19 @@ export function ContactSection({ contact }: ContactSectionProps) {
       return;
     }
 
-    setStatus("submitting");
-
-    setTimeout(() => {
-      setStatus("success");
-      setFeedbackMsg(
-        "Thank you! Your inquiry has been received by Spectrum Edu Resources. An advisor will contact you within 24 hours."
-      );
-      setFormData({
-        fullName: "",
-        email: "",
-        phone: "",
-        organisation: "",
-        divisionInterest: "Corporate Training (HRD Corp)",
-        message: "",
-      });
-    }, 900);
+    const body = [
+      `Name: ${formData.fullName}`,
+      `Email: ${formData.email}`,
+      `Phone: ${formData.phone}`,
+      `Organisation: ${formData.organisation}`,
+      `Division: ${formData.divisionInterest}`,
+      "",
+      formData.message,
+    ].join("\n");
+    const href = `mailto:${COMPANY_INFO.contact.email}?subject=${encodeURIComponent("Spectrum enquiry")}&body=${encodeURIComponent(body)}`;
+    window.location.href = href;
+    setStatus("success");
+    setFeedbackMsg("Please review and send the draft in your email app. Your enquiry has not been submitted automatically.");
   };
 
   return (
@@ -283,11 +280,11 @@ export function ContactSection({ contact }: ContactSectionProps) {
 
                 <button
                   type="submit"
-                  disabled={status === "submitting"}
+                  
                   className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-red-600 via-orange-500 to-amber-500 text-white font-bold text-sm shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2 disabled:opacity-50"
                 >
                   <Send className="w-4 h-4" />
-                  <span>{status === "submitting" ? "Submitting Inquiry..." : "Submit Inquiry"}</span>
+                  <span>Prepare Email Inquiry</span>
                 </button>
               </form>
             </div>
