@@ -243,7 +243,7 @@ export function ProgrammesCatalogueSection() {
               </span>
             </h2>
             <p className="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl leading-relaxed">
-              Each programme is 100% claimable under your HRD Corp levy and can be run as a public, in-house, or online class tailored to your industry.
+              Browse public, in-house and online courses by subject. HRD Corp claims are subject to eligibility and approval.
             </p>
           </div>
 
@@ -775,7 +775,7 @@ export function ProgrammesCatalogueSection() {
               Need a Customized Corporate In-House Programme?
             </h4>
             <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-2xl">
-              All 45 courses can be fully tailored to your industry, team structure, and corporate KPIs. We assist with complete HRD Corp grant filing and documentation.
+              Discuss a tailored syllabus, delivery schedule and learning outcomes with our training team.
             </p>
           </div>
           <div className="flex items-center gap-3 shrink-0">
