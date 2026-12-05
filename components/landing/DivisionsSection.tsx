@@ -46,7 +46,7 @@ export function DivisionsSection() {
             Our Four Strategic Divisions
           </h2>
           <p className="text-sm sm:text-base text-slate-600 mt-4 leading-relaxed">
-            Four connected services for workforce upskilling, student recruitment, lifelong education and branded learning platforms. SaaS LMS Solutions is delivered through SP LMS Builder, powered by SP Digital Systems.
+            Choose the specialist division that fits your needs.
           </p>
         </div>
 
