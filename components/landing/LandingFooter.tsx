@@ -31,7 +31,7 @@ export function LandingFooter() {
               </div>
 
               <p className="text-xs sm:text-sm text-slate-600 mt-4 leading-relaxed max-w-sm">
-                Empowering Minds. Building Futures. Delivering comprehensive HRD Corp claimable corporate training, nationwide student recruitment, lifelong micro-credentials, and SaaS LMS solutions through SP LMS Builder.
+                Malaysian education, workforce development and digital learning services.
               </p>
 
               <div className="mt-5 p-3 rounded-xl bg-amber-50 border border-amber-200 flex items-center gap-2.5">
