@@ -63,7 +63,7 @@ export function HeroSection() {
               <strong className="text-slate-900 font-semibold">Student Recruitment</strong>,{" "}
               <strong className="text-slate-900 font-semibold">Lifelong Learning</strong>, and <strong className="text-slate-900 font-semibold">SaaS LMS Solutions</strong>.{" "}
               <span className="text-orange-700 font-medium italic block mt-1.5">
-                Our mission: to bridge the gap between education and professional success.
+                Find the right training, education or digital learning solution for your goals.
               </span>
             </p>
 
@@ -166,7 +166,7 @@ export function HeroSection() {
                       Certificate Serial No: <strong className="text-orange-700 font-mono">202201007933</strong>
                     </p>
                     <p className="text-[11px] text-slate-600 mt-0.5 leading-snug">
-                      All 45 programmes can be claimed against your HRD Corp levy (public, in-house, or online).
+                      Explore funding eligibility and delivery options in our HRD Corp guide.
                     </p>
                   </div>
                 </div>
